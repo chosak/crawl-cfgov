@@ -437,9 +437,9 @@
 <li class="o-mega-menu__content-item o-mega-menu__content-2-item"
     >
     <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulations/"
+       href="/rules-policy/regulatory-agenda/"
        >
-        Interactive Regulations
+        Regulatory Agenda
     </a>
 </li>
             </ul>
@@ -466,14 +466,6 @@
         Notices and Opportunities to Comment
     </a>
 </li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulatory-agenda/"
-       >
-        Regulatory Agenda
-    </a>
-</li>
             </ul>
         </div>
     </div>
@@ -488,14 +480,6 @@
        href="/rules-policy/competition-innovation/"
        >
         Competition and Innovation
-    </a>
-</li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/advisory-committees/"
-       >
-        Advisory Committees
     </a>
 </li>
             </ul>
@@ -1098,7 +1082,6 @@
   <option value="auto-loans">Auto loans</option>
   <option value="banking">Banking</option>
   <option value="business-loans">Business loans</option>
-  <option value="call-for-evidence">Call for evidence</option>
   <option value="cfpb-milestones">CFPB milestones</option>
   <option value="cfpb-ombudsman">CFPB Ombudsman</option>
   <option value="checking-account">Checking account</option>
@@ -1146,10 +1129,7 @@
   <option value="junk-fees">Junk fees</option>
   <option value="medical-debt">Medical debt</option>
   <option value="military-lending-act">Military Lending Act</option>
-  <option value="mobile-financial-services">Mobile financial services</option>
   <option value="money-transfers">Money transfers</option>
-  <option value="mortgage-closing">Mortgage closing</option>
-  <option value="mortgage-origination">Mortgage origination</option>
   <option value="mortgages">Mortgages</option>
   <option value="mortgage-servicing">Mortgage servicing</option>
   <option value="native-communities">Native communities</option>
@@ -1179,14 +1159,11 @@
   <option value="rulemaking">Rulemaking</option>
   <option value="saving">Saving</option>
   <option value="sbrefa">SBREFA</option>
-  <option value="servicemember-civil-relief-act">Servicemember Civil Relief Act</option>
   <option value="servicemembers">Servicemembers</option>
   <option value="small-dollar-lending">Small dollar lending</option>
   <option value="student-loans">Student loans</option>
   <option value="students">Students</option>
   <option value="supervision">Supervision</option>
-  <option value="tenant-screening">Tenant screening</option>
-  <option value="truth-in-lending-act">Truth in Lending Act (TILA)</option>
   <option value="virtual-currency">Virtual currency</option>
   <option value="your-money-your-goals">Your Money Your Goals</option>
   <option value="youth">Youth</option>

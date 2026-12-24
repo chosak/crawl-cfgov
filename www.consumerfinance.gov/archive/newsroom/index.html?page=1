@@ -438,9 +438,9 @@
 <li class="o-mega-menu__content-item o-mega-menu__content-2-item"
     >
     <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulations/"
+       href="/rules-policy/regulatory-agenda/"
        >
-        Interactive Regulations
+        Regulatory Agenda
     </a>
 </li>
             </ul>
@@ -467,14 +467,6 @@
         Notices and Opportunities to Comment
     </a>
 </li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulatory-agenda/"
-       >
-        Regulatory Agenda
-    </a>
-</li>
             </ul>
         </div>
     </div>
@@ -489,14 +481,6 @@
        href="/rules-policy/competition-innovation/"
        >
         Competition and Innovation
-    </a>
-</li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/advisory-committees/"
-       >
-        Advisory Committees
     </a>
 </li>
             </ul>
@@ -1166,7 +1150,6 @@
   <option value="deceptive-practices">Deceptive practices</option>
   <option value="disasters-and-emergencies">Disasters and emergencies</option>
   <option value="discrimination">Discrimination</option>
-  <option value="diversity-and-inclusion">Diversity and inclusion</option>
   <option value="electronic-payments">Electronic payments</option>
   <option value="enforcement">Enforcement</option>
   <option value="equal-credit-opportunity-act">Equal Credit Opportunity Act</option>
@@ -1196,7 +1179,6 @@
   <option value="mortgages">Mortgages</option>
   <option value="mortgage-servicing">Mortgage servicing</option>
   <option value="native-communities">Native communities</option>
-  <option value="office-of-research-publication">Office of Research Publication</option>
   <option value="older-americans">Older Americans</option>
   <option value="ombudsman">Ombudsman</option>
   <option value="open-government">Open government</option>
@@ -1209,7 +1191,6 @@
   <option value="prepaid-cards">Prepaid cards</option>
   <option value="privacy">Privacy</option>
   <option value="private-education-loan-ombudsman">Private Education Loan Ombudsman</option>
-  <option value="procurement">Procurement</option>
   <option value="project-catalyst">Project Catalyst</option>
   <option value="public-service-loan-forgiveness">Public service loan forgiveness</option>
   <option value="real-estate-settlement-procedures-act">Real Estate Settlement Procedures Act (RESPA)</option>
